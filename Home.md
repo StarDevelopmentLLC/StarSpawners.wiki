@@ -15,13 +15,13 @@ This wiki will guide you through the use of the plugin and what it is intended f
 ### Maven
 ```
 <repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
+    <id>stardev-repo</id>
+    <url>https://repo.stardevllc.com/releases</url>
 </repository>
 ```
 ### Gradle
 ```
-maven { url 'https://jitpack.io' }
+maven { url 'https://repo.stardevllc.com/releases' }
 ```
 ## Dependency
 ### Maven
